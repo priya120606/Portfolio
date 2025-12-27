@@ -1,0 +1,182 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== Hero Section ===== */
+.hero-section {
+  padding: 120px 0;
+  background: linear-gradient(120deg, #f3e8ff, #e0f7fa);
+}
+
+.profile-img {
+  width: 280px;
+  border-radius: 50%;
+  border: 5px solid #c8b6ff;
+}
+
+.text-purple {
+  color: #a855f7;
+}
+
+.gradient-text {
+  background: linear-gradient(to right, #a855f7, #60a5fa);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.btn-purple {
+  background: linear-gradient(to right, #a855f7, #60a5fa);
+  color: white;
+  border-radius: 25px;
+}
+
+.btn-outline-purple {
+  border: 2px solid #a855f7;
+  color: #a855f7;
+  border-radius: 25px;
+}
+
+/* ===== Common Sections ===== */
+.section {
+  padding: 80px 0;
+}
+
+.card-custom {
+  padding: 25px;
+  border-radius: 15px;
+  background: #fff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.about-box {
+  padding: 20px;
+  background: #f3e8ff;
+  border-radius: 15px;
+}
+
+.edu-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  width: 70%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.bg-purple {
+  background-color: #a855f7;
+}
+
+/* ===== Scroll Reveal Animations ===== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  animation: fadeUp 1s ease forwards;
+}
+
+.reveal-left {
+  opacity: 0;
+  animation: fadeLeft 1s ease forwards;
+}
+
+.reveal-right {
+  opacity: 0;
+  animation: fadeRight 1s ease forwards;
+}
+
+/* ===== Delay Helpers ===== */
+.delay-1 {
+  animation-delay: 0.2s;
+}
+
+.delay-2 {
+  animation-delay: 0.4s;
+}
+
+.delay-3 {
+  animation-delay: 0.6s;
+}
+
+/* ===== Navbar Active & Hover Color ===== */
+.navbar .nav-link {
+  color: #555;
+  font-weight: 500;
+}
+
+.navbar .nav-link:hover {
+  color: #a855f7;
+}
+
+.navbar .nav-link.active {
+  color: #a855f7 !important;
+  font-weight: 600;
+}
+
+.nav-link {
+  color: #555;
+  font-weight: 500;
+}
+
+.nav-link.active {
+  color: #a855f7 !important;
+  font-weight: 600;
+}
+
+/* ===== Contact Section ===== */
+.contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.contact-item i {
+  font-size: 20px;
+  margin-right: 12px;
+  color: #a855f7;
+}
+
+.contact-item a {
+  text-decoration: none;
+  color: #333;
+  transition: color 0.3s;
+}
+
+.contact-item a:hover {
+  color: #a855f7;
+}
